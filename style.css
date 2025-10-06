@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: hsl(204, 43%, 93%);
+  font-family: "Karla", sans-serif;
+  min-height: 100vh;
+}
+
+.three {
+  display: flex;
+  flex-direction: column;
+  max-width: 700px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* TOP SECTION */
+.join {
+  background-color: #fff;
+  padding: 2.5rem;
+}
+
+.join h4 {
+  color: hsl(179, 62%, 43%);
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+}
+
+.join h5 {
+  color: hsl(71, 73%, 54%);
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.join p {
+  color: hsl(218, 22%, 67%);
+  line-height: 1.6;
+  font-size: 1rem;
+  max-width: 90%;
+}
+
+/* BOTTOM SECTION */
+.two {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* LEFT: SUBSCRIPTION */
+.sub {
+  flex: 1;
+  background-color: hsl(179, 62%, 43%);
+  color: white;
+  padding: 2rem;
+}
+
+.sub h6 {
+  font-size: 1.1rem;
+  text-transform: capitalize;
+  margin-bottom: 1rem;
+}
+
+.sub h2 {
+  font-size: 2rem;
+  margin-bottom: 0.3rem;
+}
+
+.sub p {
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.btn {
+  background-color: hsl(71, 73%, 54%);
+  color: white;
+  border: none;
+  width: 100%;
+  padding: 0.9rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* RIGHT: WHY US */
+.why {
+  flex: 1;
+  background-color: hsl(179, 47%, 52%);
+  color: white;
+  padding: 2rem;
+}
+
+.why h4 {
+  text-transform: capitalize;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.why ul {
+  list-style: none;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .two {
+    flex-direction: column;
+  }
+
+  .sub,
+  .why {
+    width: 100%;
+  }
+}
